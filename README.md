@@ -24,7 +24,7 @@ TestRail, removing duplicated authoring across concurrent platform and territory
 
 **Live service operations.** PlayStation Classics, a live subscription service for
 PlayStation online users: UI and gameplay work across 140+ retro titles, and the annotated
-verification documentation the programme's release sign-off depended on.
+verification documentation the program's release sign-off depended on.
 
 **Test engineering, in public.** [**site-gates**](https://github.com/DavidFgamedev/site-gates)
 is three CI gates for a static site build, with 37 tests, a passing and a failing fixture
