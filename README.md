@@ -1,11 +1,15 @@
 ## David Fernandez
 
-**QA Engineer and SDET** · San Diego, CA
+**Gameplay Engineer** · Unreal Engine 5, C++ and Blueprints · San Diego, CA
 
-Seven years at 2K and Sony PlayStation Studios, shipping and supporting titles at scale.
-Also a gameplay engineer working in Unreal Engine 5 with C++ and Blueprints.
+I built [Chale's Tribute](https://davidfgamedev.itch.io/chales-tribute), a third-person hack and slash, solo in Unreal Engine 5. The Windows build is playable.
 
-**QA screen credits:** The Last of Us Part II · Demon's Souls Remake · Borderlands 3
+- Combat in C++ and Blueprints as separate character component classes: freeflow melee with combo chains and input buffering, counterattacks, finishers, special skills, projectiles, dash and target lock
+- Enemy AI and a flying companion on separate behavior trees
+- Wave encounters scripted in Blueprint, covered in [the case study](https://davidfgamedev.vercel.app/work/chales-tribute)
+- [Editor tools](https://github.com/DavidFgamedev/DemoTitle/tree/main/UE5mix/PythonScripts) against Unreal's Python API
+
+Also a **QA Engineer and SDET**, with seven years in QA and production at 2K and Sony PlayStation Studios. QA screen credits: The Last of Us Part II, Demon's Souls Remake, Borderlands 3.
 
 ---
 
@@ -14,8 +18,8 @@ design, regression discipline, and accessibility testing. Validated internal too
 Sony's QA tools team, reading source to verify implementation against requirements and
 authoring the validation reports.
 
-**Automation and tooling.** Automated portions of bug reporting, cutting duplicate issues
-15% in the first quarter. Automated test case generation and reuse across release SKUs in
+**Automation and tooling.** Worked with Sony's QA tools team to automate portions of bug
+reporting, which cut duplicate issues 15% in the first quarter. Automated test case generation and reuse across release SKUs in
 TestRail, removing duplicated authoring across concurrent platform and territory passes.
 
 **Live service operations.** PlayStation Classics, a live subscription service for
@@ -35,10 +39,6 @@ API, with a deliberately drifted build as the failing fixture.
 [**data-qa**](https://github.com/DavidFgamedev/data-qa) validates gameplay data tables in
 Python: pytest and Hypothesis checks for schema, value ranges, cross-table references and
 balance invariants, with a broken table as the failing fixture for every check.
-
-**Gameplay engineering.** Unreal Engine 5 in C++ and Blueprints: combat systems,
-behavior-tree AI, and Python editor tooling. A third-person hack and slash built solo,
-with a playable build shipped.
 
 Fluent in English and Spanish, written and spoken.
 
