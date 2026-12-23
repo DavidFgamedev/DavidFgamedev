@@ -42,4 +42,4 @@ balance invariants, with a broken table as the failing fixture for every check.
 
 Fluent in English and Spanish, written and spoken.
 
-[Portfolio](https://davidfgamedev.vercel.app) · [LinkedIn](https://linkedin.com/in/davidfgamedev)
+[Portfolio](https://davidfgamedev.vercel.app) · [Phantoma Games](https://phantomagames.com) · [LinkedIn](https://linkedin.com/in/davidfgamedev)
