@@ -27,8 +27,9 @@ PlayStation online users: UI and gameplay work across 140+ retro titles, and the
 verification documentation the program's release sign-off depended on.
 
 **Test engineering, in public.** [**site-gates**](https://github.com/DavidFgamedev/site-gates)
-is three CI gates for a static site build, with 37 tests, a passing and a failing fixture
-for every gate, and a job that fails the build if a failing fixture ever stops failing.
+is four CI gates for a static site build, with 55 tests, a passing and a failing fixture
+for every gate, and a job that fails the build if a failing fixture ever stops failing. The
+newest drives Playwright: it fails one file at a time and confirms the page never goes blank.
 [**game-qa**](https://github.com/DavidFgamedev/game-qa) is automated QA for browser games:
 zero-dependency static checks, plus a Playwright suite that catches what source cannot,
 whether the game throws on load, whether a control does anything, and whether the win and
